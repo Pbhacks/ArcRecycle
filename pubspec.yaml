@@ -1,0 +1,48 @@
+﻿name: bin_gold
+description: Offline-first AI waste classification
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  provider: ^6.1.2
+  easy_localization: ^3.0.5
+  intl: ^0.20.2
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.1
+  shared_preferences: ^2.2.2
+  camera: ^0.10.5+5
+  flutter_animate: ^4.5.0
+  tflite_flutter: ^0.12.1
+  image: ^4.1.4
+  share_plus: ^7.2.2
+  url_launcher: ^6.2.5
+  # Push notifications
+  flutter_local_notifications: ^20.1.0
+  timezone: ^0.10.1
+  # Image picker for gallery
+  image_picker: ^1.0.7
+  # ML Kit for better object detection
+  google_mlkit_image_labeling: ^0.11.0
+  # Permission handling
+  permission_handler: ^11.3.0
+  # UUID for unique identifiers
+  uuid: ^4.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/translations/langs.json
+    - assets/rules/rules.json
+    - assets/model/waste_model.tflite
+    - assets/model/labels.txt

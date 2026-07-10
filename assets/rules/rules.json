@@ -1,0 +1,675 @@
+{
+  "US": {
+    "countryName": "United States",
+    "reference": {
+      "source": "EPA - United States Environmental Protection Agency",
+      "url": "https://www.epa.gov/recycle",
+      "lastUpdated": "2024"
+    },
+    "generalRules": [
+      "Rinse all containers before recycling",
+      "Remove caps from bottles (check local rules)",
+      "Flatten cardboard boxes",
+      "No plastic bags in curbside recycling",
+      "Keep recyclables loose, not bagged"
+    ],
+    "cities": {
+      "New York": {
+        "plastic": {"bin": "Blue Bin", "action": "recycle", "details": "Rigid plastics, bottles, jugs, containers. No plastic bags or film."},
+        "paper": {"bin": "Blue Bin", "action": "recycle", "details": "Newspapers, magazines, cardboard, office paper, mail."},
+        "glass": {"bin": "Blue Bin", "action": "recycle", "details": "Glass bottles and jars only. No mirrors, ceramics, or window glass."},
+        "organic": {"bin": "Brown Bin", "action": "compost", "details": "Food scraps, yard waste, food-soiled paper, coffee grounds."},
+        "metal": {"bin": "Blue Bin", "action": "recycle", "details": "Aluminum cans, steel cans, clean foil, empty aerosol cans."},
+        "electronics": {"bin": "E-Waste Drop-off", "action": "e-waste", "details": "Take to DSNY e-waste drop-off events or retailers. Call 311 for pickup."},
+        "batteries": {"bin": "Hazardous Waste", "action": "hazardous", "details": "Take to SAFE Disposal Events or participating retailers."},
+        "textiles": {"bin": "Donation/Re-fashioNYC", "action": "donate", "details": "Donate clean clothing or use re-fashioNYC bins."},
+        "other": {"bin": "Black Bin", "action": "landfill", "details": "Non-recyclable items go in regular trash."},
+        "localRef": "https://www.nyc.gov/assets/dsny/site/services/recycling"
+      },
+      "San Francisco": {
+        "plastic": {"bin": "Blue Bin", "action": "recycle", "details": "All rigid plastics accepted. SF accepts more plastics than most cities."},
+        "paper": {"bin": "Blue Bin", "action": "recycle", "details": "All clean paper, cardboard, cartons, pizza boxes."},
+        "glass": {"bin": "Blue Bin", "action": "recycle", "details": "All colors of glass bottles and jars."},
+        "organic": {"bin": "Green Bin", "action": "compost", "details": "All food scraps, compostable containers, yard trimmings, soiled paper."},
+        "metal": {"bin": "Blue Bin", "action": "recycle", "details": "Cans, foil, metal lids, empty aerosol cans."},
+        "electronics": {"bin": "Recology E-Waste", "action": "e-waste", "details": "Free collection at Recology facilities or schedule pickup."},
+        "batteries": {"bin": "Hazardous Waste", "action": "hazardous", "details": "Drop off at Household Hazardous Waste Facility."},
+        "textiles": {"bin": "Blue Bin/Donation", "action": "donate", "details": "Clean textiles in Blue Bin or donate."},
+        "other": {"bin": "Black Bin", "action": "landfill", "details": "Anything that can't be recycled or composted."},
+        "localRef": "https://sfrecycles.org/"
+      },
+      "Los Angeles": {
+        "plastic": {"bin": "Blue Bin", "action": "recycle", "details": "Bottles, tubs, containers #1-7. No plastic bags."},
+        "paper": {"bin": "Blue Bin", "action": "recycle", "details": "Paper, cardboard, cartons, magazines."},
+        "glass": {"bin": "Blue Bin", "action": "recycle", "details": "Bottles and jars only."},
+        "organic": {"bin": "Green Bin", "action": "compost", "details": "Food scraps, yard waste, food-soiled paper under SB 1383."},
+        "metal": {"bin": "Blue Bin", "action": "recycle", "details": "Cans, clean foil, metal containers."},
+        "electronics": {"bin": "S.A.F.E. Centers", "action": "e-waste", "details": "Drop off at S.A.F.E. Centers or schedule bulky item pickup."},
+        "batteries": {"bin": "Hazardous Waste", "action": "hazardous", "details": "S.A.F.E. Centers or participating retailers."},
+        "textiles": {"bin": "Donation", "action": "donate", "details": "Donate or place in textile recycling bins."},
+        "other": {"bin": "Black Bin", "action": "landfill", "details": "General waste."},
+        "localRef": "https://www.lacitysan.org/san/faces/home/portal/s-lsh-wwd/s-lsh-wwd-s"
+      },
+      "Chicago": {
+        "plastic": {"bin": "Blue Cart", "action": "recycle", "details": "Bottles, jugs, tubs with recycling symbol."},
+        "paper": {"bin": "Blue Cart", "action": "recycle", "details": "Paper, cardboard, newspaper, magazines."},
+        "glass": {"bin": "Blue Cart", "action": "recycle", "details": "Glass bottles and jars."},
+        "organic": {"bin": "Compost Program", "action": "compost", "details": "Limited curbside composting available; check eligibility."},
+        "metal": {"bin": "Blue Cart", "action": "recycle", "details": "Aluminum, steel cans, empty aerosol cans."},
+        "electronics": {"bin": "Drop-off Sites", "action": "e-waste", "details": "Use city-sponsored e-waste collection events."},
+        "batteries": {"bin": "Hazardous Waste", "action": "hazardous", "details": "Household Chemicals & Computer Recycling Facility."},
+        "textiles": {"bin": "Donation", "action": "donate", "details": "Donate to charity or textile recyclers."},
+        "other": {"bin": "Black Cart", "action": "landfill", "details": "Non-recyclable waste."},
+        "localRef": "https://www.chicago.gov/city/en/depts/streets/supp_info/recycling1.html"
+      }
+    }
+  },
+  "GB": {
+    "countryName": "United Kingdom",
+    "reference": {
+      "source": "WRAP UK & Local Council Guidelines",
+      "url": "https://www.recyclenow.com/",
+      "lastUpdated": "2024"
+    },
+    "generalRules": [
+      "Rinse bottles and containers",
+      "Squash bottles to save space",
+      "Remove film lids from food trays",
+      "Do not bag recyclables",
+      "Check council website for local rules"
+    ],
+    "cities": {
+      "London": {
+        "plastic": {"bin": "Green Recycling Bin", "action": "recycle", "details": "Plastic bottles, pots, tubs, trays. No black plastic or film."},
+        "paper": {"bin": "Green Recycling Bin", "action": "recycle", "details": "Newspapers, magazines, cardboard, envelopes."},
+        "glass": {"bin": "Green Recycling Bin/Bottle Bank", "action": "recycle", "details": "Bottles and jars. Separate by colour at bottle banks."},
+        "organic": {"bin": "Brown/Green Garden Bin", "action": "compost", "details": "Garden waste; some boroughs offer food waste collection."},
+        "metal": {"bin": "Green Recycling Bin", "action": "recycle", "details": "Tins, cans, foil, aerosols."},
+        "electronics": {"bin": "Reuse & Recycling Centre", "action": "e-waste", "details": "Take to local Reuse and Recycling Centres. Retailers must take back."},
+        "batteries": {"bin": "Battery Collection Points", "action": "hazardous", "details": "Supermarkets and recycling centres accept batteries."},
+        "textiles": {"bin": "Charity Shop/Textile Banks", "action": "charity", "details": "Donate to charity shops or textile recycling banks."},
+        "other": {"bin": "Black/Grey General Waste", "action": "landfill", "details": "Non-recyclable waste."},
+        "localRef": "https://www.recycleforlondon.com/"
+      },
+      "Manchester": {
+        "plastic": {"bin": "Blue Bin", "action": "recycle", "details": "Bottles, pots, tubs, trays."},
+        "paper": {"bin": "Blue Bin", "action": "recycle", "details": "Paper, card, cardboard."},
+        "glass": {"bin": "Blue Bin", "action": "recycle", "details": "Glass bottles and jars."},
+        "organic": {"bin": "Brown Bin", "action": "compost", "details": "Garden waste and food waste where available."},
+        "metal": {"bin": "Blue Bin", "action": "recycle", "details": "Cans, tins, foil, aerosols."},
+        "electronics": {"bin": "HWRC", "action": "e-waste", "details": "Take to Household Waste Recycling Centres."},
+        "batteries": {"bin": "Collection Points", "action": "hazardous", "details": "Return to shops or drop at recycling centres."},
+        "textiles": {"bin": "Textile Banks", "action": "charity", "details": "Charity shops or textile banks."},
+        "other": {"bin": "Black Bin", "action": "landfill", "details": "General waste."},
+        "localRef": "https://www.manchester.gov.uk/info/200084/bins_rubbish_and_recycling"
+      },
+      "Birmingham": {
+        "plastic": {"bin": "Recycling Box", "action": "recycle", "details": "Plastic bottles, pots, tubs."},
+        "paper": {"bin": "Recycling Box", "action": "recycle", "details": "Paper, cardboard, magazines."},
+        "glass": {"bin": "Recycling Box", "action": "recycle", "details": "Glass bottles and jars."},
+        "organic": {"bin": "Green Bin", "action": "compost", "details": "Garden waste collection service."},
+        "metal": {"bin": "Recycling Box", "action": "recycle", "details": "Cans, tins, foil."},
+        "electronics": {"bin": "Household Recycling Centre", "action": "e-waste", "details": "Book appointment at local recycling centre."},
+        "batteries": {"bin": "Retail Collection", "action": "hazardous", "details": "Supermarket collection points."},
+        "textiles": {"bin": "Charity/Banks", "action": "charity", "details": "Donate or use textile banks."},
+        "other": {"bin": "Grey Bin", "action": "landfill", "details": "Non-recyclable waste."},
+        "localRef": "https://www.birmingham.gov.uk/recycling"
+      }
+    }
+  },
+  "IN": {
+    "countryName": "India",
+    "reference": {
+      "source": "Swachh Bharat Mission & Municipal Corporation Guidelines",
+      "url": "https://swachhbharatmission.gov.in/",
+      "lastUpdated": "2024"
+    },
+    "generalRules": [
+      "Segregate waste at source into wet and dry",
+      "Do not mix sanitary waste with other waste",
+      "Store domestic hazardous waste separately",
+      "E-waste must go to authorized collectors only",
+      "Composting at home is encouraged"
+    ],
+    "cities": {
+      "Delhi": {
+        "plastic": {"bin": "Blue Bin (Dry Waste)", "action": "dry", "details": "Clean plastic bottles, bags, containers. Give to kabadiwala or dry waste collector."},
+        "paper": {"bin": "Blue Bin (Dry Waste)", "action": "dry", "details": "Newspapers, cardboard, office paper."},
+        "glass": {"bin": "Blue Bin (Dry Waste)", "action": "dry", "details": "Bottles, jars. Handle with care."},
+        "organic": {"bin": "Green Bin (Wet Waste)", "action": "wet", "details": "Kitchen waste, vegetable peels, leftover food."},
+        "metal": {"bin": "Blue Bin (Dry Waste)", "action": "dry", "details": "Tins, cans, metal containers."},
+        "electronics": {"bin": "Authorized E-Waste Collector", "action": "e-waste", "details": "Contact authorized e-waste recyclers. Producer take-back available."},
+        "batteries": {"bin": "E-Waste/Hazardous", "action": "hazardous", "details": "Do not mix with regular waste. Return to retailers."},
+        "textiles": {"bin": "Donation/Dry Waste", "action": "donate", "details": "Donate usable clothes or give to dry waste collector."},
+        "other": {"bin": "Reject Bin", "action": "reject", "details": "Sanitary waste, soiled materials in separate bags."},
+        "localRef": "https://mcdonline.nic.in/"
+      },
+      "Mumbai": {
+        "plastic": {"bin": "Blue Bin (Dry)", "action": "dry", "details": "Dry, clean plastic. Plastic bags banned."},
+        "paper": {"bin": "Blue Bin (Dry)", "action": "dry", "details": "All paper items."},
+        "glass": {"bin": "Blue Bin (Dry)", "action": "dry", "details": "Glass items to dry waste."},
+        "organic": {"bin": "Green Bin (Wet)", "action": "wet", "details": "Food waste for BMC composting."},
+        "metal": {"bin": "Blue Bin (Dry)", "action": "dry", "details": "Metal to dry waste."},
+        "electronics": {"bin": "E-Waste Collection", "action": "e-waste", "details": "Use authorized e-waste collectors."},
+        "batteries": {"bin": "Hazardous", "action": "hazardous", "details": "Separate collection required."},
+        "textiles": {"bin": "Donation", "action": "donate", "details": "Donate or give to ragpickers."},
+        "other": {"bin": "Reject", "action": "reject", "details": "Non-recyclable to reject bin."},
+        "localRef": "https://portal.mcgm.gov.in/"
+      },
+      "Bangalore": {
+        "plastic": {"bin": "White/Blue Bin (Dry)", "action": "dry", "details": "Dry plastic waste to BBMP dry waste collector."},
+        "paper": {"bin": "White/Blue Bin (Dry)", "action": "dry", "details": "Paper, cardboard to dry waste."},
+        "glass": {"bin": "White/Blue Bin (Dry)", "action": "dry", "details": "Glass bottles, jars."},
+        "organic": {"bin": "Green Bin (Wet)", "action": "wet", "details": "Kitchen waste. BBMP promotes home composting."},
+        "metal": {"bin": "White/Blue Bin (Dry)", "action": "dry", "details": "Metal cans, containers."},
+        "electronics": {"bin": "KSPCB Authorized", "action": "e-waste", "details": "E-waste to KSPCB authorized handlers."},
+        "batteries": {"bin": "Hazardous", "action": "hazardous", "details": "Collect separately."},
+        "textiles": {"bin": "Donation/Dry", "action": "donate", "details": "Donate or give to dry waste handlers."},
+        "other": {"bin": "Reject", "action": "reject", "details": "Sanitary and reject waste."},
+        "localRef": "https://bbmp.gov.in/solidwastemanagement"
+      },
+      "Chennai": {
+        "plastic": {"bin": "Blue Bin (Dry)", "action": "dry", "details": "Dry plastic to GCC collection."},
+        "paper": {"bin": "Blue Bin (Dry)", "action": "dry", "details": "Paper products."},
+        "glass": {"bin": "Blue Bin (Dry)", "action": "dry", "details": "Glass items."},
+        "organic": {"bin": "Green Bin (Wet)", "action": "wet", "details": "Biodegradable kitchen waste."},
+        "metal": {"bin": "Blue Bin (Dry)", "action": "dry", "details": "Metal items."},
+        "electronics": {"bin": "E-Waste Handler", "action": "e-waste", "details": "Authorized e-waste recyclers."},
+        "batteries": {"bin": "Hazardous", "action": "hazardous", "details": "Special collection."},
+        "textiles": {"bin": "Donation", "action": "donate", "details": "Donate usable items."},
+        "other": {"bin": "Reject", "action": "reject", "details": "Non-recyclable waste."},
+        "localRef": "https://chennaicorporation.gov.in/gcc/department/solid-waste-management/"
+      }
+    }
+  },
+  "JP": {
+    "countryName": "Japan",
+    "reference": {
+      "source": "Ministry of the Environment Japan & Municipal Guidelines",
+      "url": "https://www.env.go.jp/en/recycle/",
+      "lastUpdated": "2024"
+    },
+    "generalRules": [
+      "Rinse and dry all containers before disposal",
+      "Remove caps and labels from PET bottles",
+      "Crush cans and bottles to save space",
+      "Follow collection day schedule strictly",
+      "Use designated garbage bags for each category"
+    ],
+    "cities": {
+      "Tokyo": {
+        "plastic": {"bin": "Burnable Waste Bag", "action": "burnable", "details": "Soft plastics, bags, wrappings go in burnable. Clean containers may be recyclable."},
+        "paper": {"bin": "Recyclable Paper Collection", "action": "recyclable", "details": "Newspapers, magazines, cardboard tied separately."},
+        "glass": {"bin": "Glass Collection Day", "action": "recyclable", "details": "Separate by color (clear, brown, other). Remove caps."},
+        "organic": {"bin": "Burnable Waste Bag", "action": "burnable", "details": "Food scraps in burnable waste."},
+        "metal": {"bin": "Metal/Can Collection", "action": "recyclable", "details": "Crush cans. Rinse and place in designated bins."},
+        "electronics": {"bin": "Oversized Waste", "action": "oversized", "details": "Apply for collection via city office. Some items require recycling fee."},
+        "batteries": {"bin": "Hazardous Collection", "action": "hazardous", "details": "Special collection days. Check ward schedule."},
+        "textiles": {"bin": "Burnable/Resource", "action": "burnable", "details": "Clean textiles may be resource; dirty goes to burnable."},
+        "pet_bottles": {"bin": "PET Bottle Collection", "action": "recyclable", "details": "Remove cap and label. Rinse and crush."},
+        "cans": {"bin": "Can Collection Day", "action": "recyclable", "details": "Aluminum and steel cans together."},
+        "other": {"bin": "Non-Burnable Bag", "action": "non-burnable", "details": "Ceramics, small metal items, non-recyclable plastics."},
+        "localRef": "https://www.city.tokyo.lg.jp/kankyo/"
+      },
+      "Osaka": {
+        "plastic": {"bin": "Burnable", "action": "burnable", "details": "Plastic packaging in burnable waste."},
+        "paper": {"bin": "Resource Collection", "action": "recyclable", "details": "Tie newspapers, magazines separately."},
+        "glass": {"bin": "Bottle Collection", "action": "recyclable", "details": "Glass bottles separated by color."},
+        "organic": {"bin": "Burnable", "action": "burnable", "details": "Kitchen waste in burnable."},
+        "metal": {"bin": "Can Collection", "action": "recyclable", "details": "Cans rinsed and crushed."},
+        "electronics": {"bin": "Large-sized", "action": "oversized", "details": "Schedule pickup with city."},
+        "batteries": {"bin": "Hazardous", "action": "hazardous", "details": "Special collection."},
+        "textiles": {"bin": "Burnable/Resource", "action": "burnable", "details": "Check condition."},
+        "pet_bottles": {"bin": "PET Collection", "action": "recyclable", "details": "Caps off, rinsed."},
+        "cans": {"bin": "Can Day", "action": "recyclable", "details": "Steel and aluminum."},
+        "other": {"bin": "Non-Burnable", "action": "non-burnable", "details": "Other items."},
+        "localRef": "https://www.city.osaka.lg.jp/kankyo/"
+      },
+      "Kyoto": {
+        "plastic": {"bin": "Burnable/Resource", "action": "burnable", "details": "Clean plastic containers to resource; other to burnable."},
+        "paper": {"bin": "Resource Day", "action": "recyclable", "details": "Separated paper items."},
+        "glass": {"bin": "Bin Collection", "action": "recyclable", "details": "Bottles by color."},
+        "organic": {"bin": "Burnable", "action": "burnable", "details": "Food scraps."},
+        "metal": {"bin": "Can Day", "action": "recyclable", "details": "Cans."},
+        "electronics": {"bin": "Oversized", "action": "oversized", "details": "Apply for pickup."},
+        "batteries": {"bin": "Hazardous", "action": "hazardous", "details": "Special handling."},
+        "textiles": {"bin": "Resource/Burnable", "action": "burnable", "details": "Based on condition."},
+        "pet_bottles": {"bin": "PET Day", "action": "recyclable", "details": "Clean, flat."},
+        "cans": {"bin": "Can Collection", "action": "recyclable", "details": "Rinsed."},
+        "other": {"bin": "Non-Burnable", "action": "non-burnable", "details": "Other waste."},
+        "localRef": "https://www.city.kyoto.lg.jp/kankyo/"
+      },
+      "Yokohama": {
+        "plastic": {"bin": "Burnable", "action": "burnable", "details": "Plastic in burnable unless marked recyclable."},
+        "paper": {"bin": "Resource", "action": "recyclable", "details": "Paper products tied."},
+        "glass": {"bin": "Bottle Day", "action": "recyclable", "details": "Sorted by color."},
+        "organic": {"bin": "Burnable", "action": "burnable", "details": "Food waste."},
+        "metal": {"bin": "Can Day", "action": "recyclable", "details": "Cans."},
+        "electronics": {"bin": "Oversized", "action": "oversized", "details": "Request collection."},
+        "batteries": {"bin": "Hazardous", "action": "hazardous", "details": "Special days."},
+        "textiles": {"bin": "Resource", "action": "burnable", "details": "Clean clothes may be resource."},
+        "pet_bottles": {"bin": "PET Collection", "action": "recyclable", "details": "No caps."},
+        "cans": {"bin": "Can Collection", "action": "recyclable", "details": "Crushed."},
+        "other": {"bin": "Non-Burnable", "action": "non-burnable", "details": "Non-burnable items."},
+        "localRef": "https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/gomi-recycle/"
+      }
+    }
+  },
+  "DE": {
+    "countryName": "Germany",
+    "reference": {
+      "source": "Bundesministerium für Umwelt (BMU) & Der Grüne Punkt",
+      "url": "https://www.verbraucherzentrale.de/wissen/umwelt-haushalt/abfall",
+      "lastUpdated": "2024"
+    },
+    "generalRules": [
+      "Use the Gelbe Sack/Tonne for packaging with Grüner Punkt",
+      "Glass must be separated by color",
+      "Paper and cardboard go in blue bin",
+      "Organic waste in brown/green bio-bin",
+      "Pfand bottles should be returned for deposit"
+    ],
+    "cities": {
+      "Berlin": {
+        "plastic": {"bin": "Gelbe Tonne/Sack", "action": "gelber_sack", "details": "Packaging with Grüner Punkt, plastic containers, foils, Tetra Paks."},
+        "paper": {"bin": "Blaue Tonne", "action": "paper_bin", "details": "Paper, cardboard, newspapers, magazines. No coated paper."},
+        "glass": {"bin": "Glascontainer", "action": "glass_container", "details": "Sort by color: Weißglas, Grünglas, Braunglas. No ceramics."},
+        "organic": {"bin": "Biotonne", "action": "bio_bin", "details": "Food waste, garden waste, coffee filters, paper towels."},
+        "metal": {"bin": "Gelbe Tonne", "action": "gelber_sack", "details": "Metal packaging, cans, foil, empty spray cans."},
+        "electronics": {"bin": "Wertstoffhof/BSR", "action": "wertstoffhof", "details": "Free drop-off at BSR recycling centers. Retailers must accept old devices."},
+        "batteries": {"bin": "Sammelboxen", "action": "hazardous", "details": "Drop at supermarkets, electronics stores, or recycling centers."},
+        "textiles": {"bin": "Altkleidercontainer", "action": "container", "details": "Clean clothes in textile containers. Many charity collections available."},
+        "other": {"bin": "Restmüll", "action": "restmuell", "details": "Non-recyclable waste to gray/black bin."},
+        "localRef": "https://www.bsr.de/"
+      },
+      "Munich": {
+        "plastic": {"bin": "Gelbe Tonne", "action": "gelber_sack", "details": "Verpackungen, Folien, Tetra Pak."},
+        "paper": {"bin": "Blaue Tonne", "action": "paper_bin", "details": "Altpapier, Karton, Zeitungen."},
+        "glass": {"bin": "Glascontainer", "action": "glass_container", "details": "Nach Farbe sortiert."},
+        "organic": {"bin": "Biotonne", "action": "bio_bin", "details": "Bioabfall, Gartenabfall."},
+        "metal": {"bin": "Gelbe Tonne", "action": "gelber_sack", "details": "Dosen, Metallverpackungen."},
+        "electronics": {"bin": "Wertstoffhof", "action": "wertstoffhof", "details": "AWM Wertstoffhöfe in ganz München."},
+        "batteries": {"bin": "Sammlung", "action": "hazardous", "details": "Rückgabe im Handel."},
+        "textiles": {"bin": "Altkleidersammlung", "action": "container", "details": "Container oder Spende."},
+        "other": {"bin": "Restmüll", "action": "restmuell", "details": "Graue Tonne."},
+        "localRef": "https://www.awm-muenchen.de/"
+      },
+      "Hamburg": {
+        "plastic": {"bin": "Gelbe Tonne", "action": "gelber_sack", "details": "Kunststoffverpackungen."},
+        "paper": {"bin": "Blaue Tonne", "action": "paper_bin", "details": "Papier, Pappe."},
+        "glass": {"bin": "Glascontainer", "action": "glass_container", "details": "Farbgetrennt."},
+        "organic": {"bin": "Grüne Biotonne", "action": "bio_bin", "details": "Bioabfall."},
+        "metal": {"bin": "Gelbe Tonne", "action": "gelber_sack", "details": "Metallverpackungen."},
+        "electronics": {"bin": "Recyclinghof", "action": "wertstoffhof", "details": "Stadtreinigung Recyclinghöfe."},
+        "batteries": {"bin": "Handel", "action": "hazardous", "details": "Im Handel zurückgeben."},
+        "textiles": {"bin": "Container", "action": "container", "details": "Altkleidercontainer."},
+        "other": {"bin": "Schwarze Tonne", "action": "restmuell", "details": "Restmüll."},
+        "localRef": "https://www.stadtreinigung.hamburg/"
+      },
+      "Frankfurt": {
+        "plastic": {"bin": "Gelber Sack", "action": "gelber_sack", "details": "Leichtverpackungen."},
+        "paper": {"bin": "Blaue Tonne", "action": "paper_bin", "details": "Altpapier."},
+        "glass": {"bin": "Glascontainer", "action": "glass_container", "details": "Weiß, grün, braun getrennt."},
+        "organic": {"bin": "Biotonne", "action": "bio_bin", "details": "Organische Abfälle."},
+        "metal": {"bin": "Gelber Sack", "action": "gelber_sack", "details": "Metall mit Verpackungen."},
+        "electronics": {"bin": "FES Wertstoffhöfe", "action": "wertstoffhof", "details": "Kostenlose Abgabe bei FES."},
+        "batteries": {"bin": "Sammelstellen", "action": "hazardous", "details": "Handel oder Wertstoffhof."},
+        "textiles": {"bin": "Altkleider", "action": "container", "details": "Container nutzen."},
+        "other": {"bin": "Restmüll", "action": "restmuell", "details": "Restmülltonne."},
+        "localRef": "https://www.fes-frankfurt.de/"
+      }
+    }
+  },
+  "FR": {
+    "countryName": "France",
+    "reference": {
+      "source": "ADEME & Citeo",
+      "url": "https://www.ecologie.gouv.fr/politiques/dechets",
+      "lastUpdated": "2024"
+    },
+    "generalRules": [
+      "Yellow bin for recyclable packaging",
+      "Glass in dedicated containers only",
+      "Do not bag recyclables",
+      "From 2023, all plastic packaging is accepted in yellow bin",
+      "Composting becomes mandatory by 2024"
+    ],
+    "cities": {
+      "Paris": {
+        "plastic": {"bin": "Bac Jaune", "action": "jaune", "details": "Tous les emballages plastiques depuis 2023. Bouteilles, barquettes, films."},
+        "paper": {"bin": "Bac Jaune", "action": "jaune", "details": "Papiers, journaux, cartons, magazines."},
+        "glass": {"bin": "Colonne Verte", "action": "vert", "details": "Bouteilles, pots, bocaux. Déposez dans les bornes."},
+        "organic": {"bin": "Bac Marron/Compost", "action": "compost", "details": "Déchets alimentaires. Compostage obligatoire depuis 2024."},
+        "metal": {"bin": "Bac Jaune", "action": "jaune", "details": "Canettes, boîtes de conserve, aérosols vides."},
+        "electronics": {"bin": "Déchèterie/Magasin", "action": "dechetterie", "details": "Rapporter en magasin ou déchèterie. Obligation de reprise."},
+        "batteries": {"bin": "Points de Collecte", "action": "hazardous", "details": "Conteneurs en magasin ou déchèterie."},
+        "textiles": {"bin": "Bornes Le Relais/Emmaüs", "action": "container", "details": "Bornes textiles ou don à association."},
+        "other": {"bin": "Bac Gris/Vert Foncé", "action": "ordures", "details": "Ordures ménagères non recyclables."},
+        "localRef": "https://www.paris.fr/pages/les-regles-du-tri-selectif-2371"
+      },
+      "Lyon": {
+        "plastic": {"bin": "Bac Jaune", "action": "jaune", "details": "Emballages plastiques."},
+        "paper": {"bin": "Bac Jaune", "action": "jaune", "details": "Papiers, cartons."},
+        "glass": {"bin": "Borne Verte", "action": "vert", "details": "Verre uniquement."},
+        "organic": {"bin": "Compost/Bac Marron", "action": "compost", "details": "Biodéchets."},
+        "metal": {"bin": "Bac Jaune", "action": "jaune", "details": "Métal."},
+        "electronics": {"bin": "Déchèterie", "action": "dechetterie", "details": "Déchèteries du Grand Lyon."},
+        "batteries": {"bin": "Collecte", "action": "hazardous", "details": "Points de collecte."},
+        "textiles": {"bin": "Bornes", "action": "container", "details": "Bornes textiles."},
+        "other": {"bin": "Bac Gris", "action": "ordures", "details": "Ordures ménagères."},
+        "localRef": "https://www.grandlyon.com/services/gestion-des-dechets.html"
+      },
+      "Marseille": {
+        "plastic": {"bin": "Bac Jaune", "action": "jaune", "details": "Tous emballages plastiques."},
+        "paper": {"bin": "Bac Jaune", "action": "jaune", "details": "Papiers et cartons."},
+        "glass": {"bin": "Borne Verte", "action": "vert", "details": "Verre."},
+        "organic": {"bin": "Compost", "action": "compost", "details": "Compostage des biodéchets."},
+        "metal": {"bin": "Bac Jaune", "action": "jaune", "details": "Métaux."},
+        "electronics": {"bin": "Déchèterie", "action": "dechetterie", "details": "Apport en déchèterie."},
+        "batteries": {"bin": "Collecte", "action": "hazardous", "details": "Points de collecte."},
+        "textiles": {"bin": "Bornes", "action": "container", "details": "Bornes Le Relais."},
+        "other": {"bin": "Bac Gris", "action": "ordures", "details": "Ordures."},
+        "localRef": "https://www.marseille.fr/environnement/proprete-dechets"
+      }
+    }
+  },
+  "AU": {
+    "countryName": "Australia",
+    "reference": {
+      "source": "National Waste Policy & State EPA Guidelines",
+      "url": "https://www.dcceew.gov.au/environment/protection/waste",
+      "lastUpdated": "2024"
+    },
+    "generalRules": [
+      "Rinse containers before recycling",
+      "No plastic bags in yellow bin",
+      "Check local council for specific rules",
+      "Use FOGO bin for food and garden organics where available",
+      "Soft plastics go to REDcycle drop-offs"
+    ],
+    "cities": {
+      "Sydney": {
+        "plastic": {"bin": "Yellow Bin", "action": "recycle", "details": "Hard plastics (bottles, containers, tubs). No soft plastics."},
+        "paper": {"bin": "Yellow Bin", "action": "recycle", "details": "Paper, cardboard, magazines, newspapers."},
+        "glass": {"bin": "Yellow Bin", "action": "recycle", "details": "Glass bottles and jars. No broken glass."},
+        "organic": {"bin": "Green Bin (FOGO)", "action": "green_bin", "details": "Food scraps, garden waste, food-soiled paper."},
+        "metal": {"bin": "Yellow Bin", "action": "recycle", "details": "Cans, tins, aerosol cans, foil."},
+        "electronics": {"bin": "E-Waste Drop-off", "action": "e-waste", "details": "Council e-waste collection or drop at designated points."},
+        "batteries": {"bin": "Hazardous Waste", "action": "hazardous", "details": "Drop at participating Aldi, Battery World, or council events."},
+        "textiles": {"bin": "Charity/Red Bins", "action": "charity", "details": "Donate to charity shops or use clothing recycling bins."},
+        "other": {"bin": "Red Bin", "action": "red_bin", "details": "General waste that cannot be recycled."},
+        "localRef": "https://www.cityofsydney.nsw.gov.au/waste-recycling-services"
+      },
+      "Melbourne": {
+        "plastic": {"bin": "Yellow Bin", "action": "recycle", "details": "Rigid plastics only."},
+        "paper": {"bin": "Yellow Bin", "action": "recycle", "details": "Paper and cardboard."},
+        "glass": {"bin": "Purple Bin (some areas)", "action": "recycle", "details": "Glass may have separate purple bin. Check council."},
+        "organic": {"bin": "Green Bin", "action": "green_bin", "details": "FOGO - Food Organics Garden Organics."},
+        "metal": {"bin": "Yellow Bin", "action": "recycle", "details": "Metal cans, tins."},
+        "electronics": {"bin": "E-Waste Collection", "action": "e-waste", "details": "Drop at transfer stations or e-waste events."},
+        "batteries": {"bin": "Hazardous", "action": "hazardous", "details": "Participating retailers or council drop-off."},
+        "textiles": {"bin": "Charity", "action": "charity", "details": "Op shops or textile recycling."},
+        "other": {"bin": "Garbage Bin", "action": "red_bin", "details": "Landfill."},
+        "localRef": "https://www.melbourne.vic.gov.au/residents/waste-recycling/Pages/waste-recycling.aspx"
+      },
+      "Brisbane": {
+        "plastic": {"bin": "Yellow Bin", "action": "recycle", "details": "Plastic containers and bottles."},
+        "paper": {"bin": "Yellow Bin", "action": "recycle", "details": "Paper, cardboard."},
+        "glass": {"bin": "Yellow Bin", "action": "recycle", "details": "Glass bottles and jars."},
+        "organic": {"bin": "Green Bin", "action": "green_bin", "details": "Garden waste. Food organics in some areas."},
+        "metal": {"bin": "Yellow Bin", "action": "recycle", "details": "Cans and tins."},
+        "electronics": {"bin": "Resource Recovery", "action": "e-waste", "details": "Council Resource Recovery Centres."},
+        "batteries": {"bin": "Hazardous", "action": "hazardous", "details": "Drop at designated locations."},
+        "textiles": {"bin": "Charity", "action": "charity", "details": "Donate or recycle."},
+        "other": {"bin": "Red Bin", "action": "red_bin", "details": "General waste."},
+        "localRef": "https://www.brisbane.qld.gov.au/clean-and-green/rubbish-tips-and-recycling"
+      }
+    }
+  },
+  "CA": {
+    "countryName": "Canada",
+    "reference": {
+      "source": "Environment and Climate Change Canada & Provincial Guidelines",
+      "url": "https://www.canada.ca/en/environment-climate-change/services/managing-reducing-waste.html",
+      "lastUpdated": "2024"
+    },
+    "generalRules": [
+      "Rinse containers before recycling",
+      "Flatten boxes and cartons",
+      "No plastic bags in blue bin",
+      "Organics go in green bin",
+      "Check provincial/municipal rules for specifics"
+    ],
+    "cities": {
+      "Toronto": {
+        "plastic": {"bin": "Blue Bin", "action": "blue_bin", "details": "Plastic bottles, jugs, tubs, lids. Empty and rinse."},
+        "paper": {"bin": "Blue Bin", "action": "blue_bin", "details": "Newspapers, magazines, cardboard, cartons."},
+        "glass": {"bin": "Blue Bin", "action": "blue_bin", "details": "Glass bottles and jars."},
+        "organic": {"bin": "Green Bin", "action": "green_bin", "details": "Food waste, food-soiled paper, pet waste in certified bags."},
+        "metal": {"bin": "Blue Bin", "action": "blue_bin", "details": "Cans, foil, empty aerosol cans."},
+        "electronics": {"bin": "Depot/Events", "action": "depot", "details": "Drop at Community Environment Days or designated depots."},
+        "batteries": {"bin": "Hazardous Waste", "action": "hazardous", "details": "Orange Drop locations or depots."},
+        "textiles": {"bin": "Donation", "action": "donate", "details": "Donate to charity or use textile drop-boxes."},
+        "other": {"bin": "Garbage Bin", "action": "garbage", "details": "Non-recyclable waste."},
+        "localRef": "https://www.toronto.ca/services-payments/recycling-organics-garbage/"
+      },
+      "Vancouver": {
+        "plastic": {"bin": "Blue Box/Bin", "action": "blue_bin", "details": "Containers and packaging."},
+        "paper": {"bin": "Blue Box/Bin", "action": "blue_bin", "details": "Paper, cardboard, cartons."},
+        "glass": {"bin": "Blue Box/Bin", "action": "blue_bin", "details": "Glass bottles and jars."},
+        "organic": {"bin": "Green Bin", "action": "green_bin", "details": "Food scraps, food-soiled paper, yard trimmings."},
+        "metal": {"bin": "Blue Box", "action": "blue_bin", "details": "Metal containers."},
+        "electronics": {"bin": "Return-It Depot", "action": "depot", "details": "Return to depot or retailer."},
+        "batteries": {"bin": "Call2Recycle", "action": "hazardous", "details": "Drop at participating retailers."},
+        "textiles": {"bin": "Donation", "action": "donate", "details": "Donate or textile recycling."},
+        "other": {"bin": "Garbage", "action": "garbage", "details": "Black bin for garbage."},
+        "localRef": "https://vancouver.ca/home-property-development/garbage-and-recycling.aspx"
+      },
+      "Montreal": {
+        "plastic": {"bin": "Bac de Recyclage", "action": "blue_bin", "details": "Plastiques rigides, contenants."},
+        "paper": {"bin": "Bac de Recyclage", "action": "blue_bin", "details": "Papier, carton, journaux."},
+        "glass": {"bin": "Bac de Recyclage", "action": "blue_bin", "details": "Verre."},
+        "organic": {"bin": "Bac Brun", "action": "green_bin", "details": "Résidus alimentaires, résidus verts."},
+        "metal": {"bin": "Bac de Recyclage", "action": "blue_bin", "details": "Métaux."},
+        "electronics": {"bin": "Écocentre", "action": "depot", "details": "Apporter aux écocentres."},
+        "batteries": {"bin": "Points de Dépôt", "action": "hazardous", "details": "Points de collecte."},
+        "textiles": {"bin": "Don", "action": "donate", "details": "Donner aux organismes."},
+        "other": {"bin": "Ordures", "action": "garbage", "details": "Déchets non-recyclables."},
+        "localRef": "https://montreal.ca/sujets/matieres-residuelles"
+      }
+    }
+  },
+  "KR": {
+    "countryName": "South Korea",
+    "reference": {
+      "source": "Ministry of Environment Korea & Municipal Guidelines",
+      "url": "https://www.me.go.kr/eng/",
+      "lastUpdated": "2024"
+    },
+    "generalRules": [
+      "Volume-based waste fee system applies",
+      "Must use designated garbage bags",
+      "Food waste must go in dedicated bins",
+      "Recyclables must be sorted by type",
+      "Large items require stickers from convenience stores"
+    ],
+    "cities": {
+      "Seoul": {
+        "plastic": {"bin": "Recycling Area", "action": "recycle", "details": "Sort by type: PET, PP, PE separately. Rinse and remove labels."},
+        "paper": {"bin": "Recycling Area", "action": "recycle", "details": "Tie newspapers, flatten boxes. No coated paper."},
+        "glass": {"bin": "Recycling Area", "action": "recycle", "details": "Sort by color. Remove caps and rinse."},
+        "organic": {"bin": "Food Waste Bin", "action": "food_waste", "details": "RFID food waste bins. Charged by weight."},
+        "metal": {"bin": "Recycling Area", "action": "recycle", "details": "Cans separated."},
+        "electronics": {"bin": "E-Waste Collection", "action": "e-waste", "details": "Schedule pickup or return to retailer."},
+        "batteries": {"bin": "Collection Box", "action": "hazardous", "details": "Drop at apartment complexes or public collection points."},
+        "textiles": {"bin": "Clothing Bin", "action": "recycle", "details": "Clothing bins in apartment complexes."},
+        "other": {"bin": "Volume-Rate Bag", "action": "general", "details": "Must use paid garbage bags."},
+        "localRef": "https://www.seoul.go.kr/main/index.jsp"
+      },
+      "Busan": {
+        "plastic": {"bin": "Recycling", "action": "recycle", "details": "Sorted plastics."},
+        "paper": {"bin": "Recycling", "action": "recycle", "details": "Paper products tied."},
+        "glass": {"bin": "Recycling", "action": "recycle", "details": "Glass bottles."},
+        "organic": {"bin": "Food Waste", "action": "food_waste", "details": "Food waste system."},
+        "metal": {"bin": "Recycling", "action": "recycle", "details": "Metal cans."},
+        "electronics": {"bin": "Collection", "action": "e-waste", "details": "E-waste collection."},
+        "batteries": {"bin": "Collection", "action": "hazardous", "details": "Battery collection."},
+        "textiles": {"bin": "Clothing Bin", "action": "recycle", "details": "Textile bins."},
+        "other": {"bin": "Paid Bag", "action": "general", "details": "Volume-based bags."},
+        "localRef": "https://www.busan.go.kr/"
+      }
+    }
+  },
+  "CN": {
+    "countryName": "China",
+    "reference": {
+      "source": "Ministry of Ecology and Environment & Municipal Guidelines",
+      "url": "http://www.mee.gov.cn/",
+      "lastUpdated": "2024"
+    },
+    "generalRules": [
+      "Four-category sorting system since 2019",
+      "Recyclable, Kitchen/Wet, Hazardous, Other/Dry",
+      "Penalties for incorrect sorting",
+      "Large appliances require scheduled pickup",
+      "Food waste must be sorted out"
+    ],
+    "cities": {
+      "Beijing": {
+        "plastic": {"bin": "Blue Bin (Recyclable)", "action": "recyclable", "details": "Clean plastic bottles, containers."},
+        "paper": {"bin": "Blue Bin (Recyclable)", "action": "recyclable", "details": "Paper, cardboard, books."},
+        "glass": {"bin": "Blue Bin (Recyclable)", "action": "recyclable", "details": "Glass bottles, jars."},
+        "organic": {"bin": "Green Bin (Kitchen Waste)", "action": "kitchen_waste", "details": "Food scraps, leftovers, peels."},
+        "metal": {"bin": "Blue Bin (Recyclable)", "action": "recyclable", "details": "Metal cans, items."},
+        "electronics": {"bin": "Red Bin (Hazardous)", "action": "hazardous", "details": "E-waste in hazardous or schedule pickup."},
+        "batteries": {"bin": "Red Bin (Hazardous)", "action": "hazardous", "details": "Must go in hazardous waste bin."},
+        "textiles": {"bin": "Blue Bin (Recyclable)", "action": "recyclable", "details": "Clean clothing in recyclable."},
+        "other": {"bin": "Gray Bin (Other)", "action": "other_waste", "details": "Non-recyclable, non-hazardous waste."},
+        "localRef": "http://www.beijing.gov.cn/"
+      },
+      "Shanghai": {
+        "plastic": {"bin": "Blue Bin (Recyclable)", "action": "recyclable", "details": "Clean recyclable plastics."},
+        "paper": {"bin": "Blue Bin (Recyclable)", "action": "recyclable", "details": "Paper products."},
+        "glass": {"bin": "Blue Bin (Recyclable)", "action": "recyclable", "details": "Glass items."},
+        "organic": {"bin": "Brown Bin (Wet Waste)", "action": "wet_waste", "details": "Food scraps, organic material."},
+        "metal": {"bin": "Blue Bin (Recyclable)", "action": "recyclable", "details": "Metal recyclables."},
+        "electronics": {"bin": "Red Bin/Pickup", "action": "hazardous", "details": "Hazardous or schedule collection."},
+        "batteries": {"bin": "Red Bin (Hazardous)", "action": "hazardous", "details": "Batteries are hazardous."},
+        "textiles": {"bin": "Blue Bin (Recyclable)", "action": "recyclable", "details": "Textiles if clean."},
+        "other": {"bin": "Black Bin (Dry Waste)", "action": "dry_waste", "details": "Dry, non-recyclable waste."},
+        "localRef": "https://www.shanghai.gov.cn/"
+      }
+    }
+  },
+  "BR": {
+    "countryName": "Brazil",
+    "reference": {
+      "source": "CONAMA & Política Nacional de Resíduos Sólidos",
+      "url": "https://www.gov.br/mma/pt-br",
+      "lastUpdated": "2024"
+    },
+    "generalRules": [
+      "Color-coded bins: Blue (paper), Red (plastic), Green (glass), Yellow (metal)",
+      "Brown for organic waste",
+      "Cooperatives handle much of recycling",
+      "E-waste must go to authorized collectors",
+      "Reverse logistics required for many products"
+    ],
+    "cities": {
+      "Sao Paulo": {
+        "plastic": {"bin": "Red Bin/Coleta Seletiva", "action": "recycle", "details": "Plásticos limpos para coleta seletiva."},
+        "paper": {"bin": "Blue Bin/Coleta Seletiva", "action": "recycle", "details": "Papéis, papelão, revistas."},
+        "glass": {"bin": "Green Bin/Coleta Seletiva", "action": "recycle", "details": "Vidros limpos."},
+        "organic": {"bin": "Brown Bin", "action": "organic", "details": "Restos de comida, cascas."},
+        "metal": {"bin": "Yellow Bin/Coleta Seletiva", "action": "recycle", "details": "Latas, metais."},
+        "electronics": {"bin": "Ponto de Entrega", "action": "e-waste", "details": "Levar a pontos de coleta autorizados."},
+        "batteries": {"bin": "Coleta Especial", "action": "hazardous", "details": "Logística reversa em lojas."},
+        "textiles": {"bin": "Doação", "action": "donate", "details": "Doar para ONGs ou brechós."},
+        "other": {"bin": "Cinza (Rejeito)", "action": "rejeito", "details": "Lixo não reciclável."},
+        "localRef": "https://www.prefeitura.sp.gov.br/cidade/secretarias/subprefeituras/amlurb/"
+      },
+      "Rio de Janeiro": {
+        "plastic": {"bin": "Coleta Seletiva", "action": "recycle", "details": "Plásticos recicláveis."},
+        "paper": {"bin": "Coleta Seletiva", "action": "recycle", "details": "Papéis e papelão."},
+        "glass": {"bin": "Coleta Seletiva", "action": "recycle", "details": "Vidros."},
+        "organic": {"bin": "Orgânico", "action": "organic", "details": "Resíduos orgânicos."},
+        "metal": {"bin": "Coleta Seletiva", "action": "recycle", "details": "Metais."},
+        "electronics": {"bin": "Ecoponto", "action": "e-waste", "details": "Ecopontos da cidade."},
+        "batteries": {"bin": "Coleta Especial", "action": "hazardous", "details": "Retornar ao comércio."},
+        "textiles": {"bin": "Doação", "action": "donate", "details": "Doação."},
+        "other": {"bin": "Rejeito", "action": "rejeito", "details": "Lixo comum."},
+        "localRef": "https://www.rio.rj.gov.br/web/comlurb"
+      }
+    }
+  },
+  "SG": {
+    "countryName": "Singapore",
+    "reference": {
+      "source": "National Environment Agency (NEA)",
+      "url": "https://www.nea.gov.sg/our-services/waste-management",
+      "lastUpdated": "2024"
+    },
+    "generalRules": [
+      "Single-stream recycling in blue bins",
+      "No need to sort recyclables",
+      "Keep recyclables clean and dry",
+      "E-waste collection at designated points",
+      "Food waste typically goes to general waste (incinerated)"
+    ],
+    "cities": {
+      "Singapore": {
+        "plastic": {"bin": "Blue Recycling Bin", "action": "recycle", "details": "Clean plastic bottles, containers. No plastic bags."},
+        "paper": {"bin": "Blue Recycling Bin", "action": "recycle", "details": "Paper, cardboard, newspapers, magazines."},
+        "glass": {"bin": "Blue Recycling Bin", "action": "recycle", "details": "Glass bottles and jars."},
+        "organic": {"bin": "General Waste Chute", "action": "general", "details": "Food waste to general waste (incinerated). Composting pilots ongoing."},
+        "metal": {"bin": "Blue Recycling Bin", "action": "recycle", "details": "Metal cans, tins."},
+        "electronics": {"bin": "E-Waste Bins/Collection", "action": "e-waste", "details": "ALBA e-waste bins, retailers, or collection drives."},
+        "batteries": {"bin": "E-Waste Collection", "action": "e-waste", "details": "Batteries included in e-waste. Drop at designated bins."},
+        "textiles": {"bin": "Donation/Textile Bins", "action": "donate", "details": "Donate or use textile recycling bins."},
+        "other": {"bin": "General Waste", "action": "general", "details": "Non-recyclable waste to general waste for incineration."},
+        "localRef": "https://www.nea.gov.sg/our-services/waste-management/3r-programmes-and-what-to-recycle"
+      }
+    }
+  },
+  "AE": {
+    "countryName": "United Arab Emirates",
+    "reference": {
+      "source": "UAE Ministry of Climate Change and Environment & Municipal Guidelines",
+      "url": "https://www.moccae.gov.ae/",
+      "lastUpdated": "2024"
+    },
+    "generalRules": [
+      "Segregate recyclables from general waste",
+      "Green for organic, blue for recyclables",
+      "E-waste to authorized collectors only",
+      "Hazardous waste must be disposed separately",
+      "Many malls have recycling drop-off points"
+    ],
+    "cities": {
+      "Dubai": {
+        "plastic": {"bin": "Blue Bin", "action": "recycle", "details": "Plastic bottles, containers. Rinse before disposal."},
+        "paper": {"bin": "Blue Bin", "action": "recycle", "details": "Paper, cardboard, magazines."},
+        "glass": {"bin": "Blue Bin", "action": "recycle", "details": "Glass bottles and jars."},
+        "organic": {"bin": "Green Bin", "action": "organic", "details": "Food waste, biodegradable materials."},
+        "metal": {"bin": "Blue Bin", "action": "recycle", "details": "Aluminum cans, metal containers."},
+        "electronics": {"bin": "E-Waste Collection", "action": "e-waste", "details": "Enviroserve or Dubai Municipality e-waste collection."},
+        "batteries": {"bin": "Hazardous Waste", "action": "hazardous", "details": "Designated collection points."},
+        "textiles": {"bin": "Donation/Collection", "action": "donate", "details": "Donate or use textile collection services."},
+        "other": {"bin": "Black/Gray Bin", "action": "general", "details": "General waste."},
+        "localRef": "https://www.dm.gov.ae/municipality-business/waste-management/"
+      },
+      "Abu Dhabi": {
+        "plastic": {"bin": "Recycling Bin", "action": "recycle", "details": "Recyclable plastics."},
+        "paper": {"bin": "Recycling Bin", "action": "recycle", "details": "Paper products."},
+        "glass": {"bin": "Recycling Bin", "action": "recycle", "details": "Glass items."},
+        "organic": {"bin": "Organic Bin", "action": "organic", "details": "Food waste."},
+        "metal": {"bin": "Recycling Bin", "action": "recycle", "details": "Metal items."},
+        "electronics": {"bin": "Tadweer Collection", "action": "e-waste", "details": "Tadweer e-waste services."},
+        "batteries": {"bin": "Hazardous", "action": "hazardous", "details": "Separate collection."},
+        "textiles": {"bin": "Donation", "action": "donate", "details": "Charity donation."},
+        "other": {"bin": "General Waste", "action": "general", "details": "Non-recyclable waste."},
+        "localRef": "https://www.tadweer.ae/"
+      }
+    }
+  }
+}
